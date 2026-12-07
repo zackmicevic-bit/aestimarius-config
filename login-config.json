@@ -1,12 +1,12 @@
 {
   "v": 1,
   "announcement": {
-    "body": "TEST3 — final delete-propagation check. Ignore.",
-    "updatedAt": "2026-12-07T13:02:42.655Z"
+    "body": "TEST4 — annotated retry check. Ignore.",
+    "updatedAt": "2026-12-07T13:04:05.345Z"
   },
   "logo": {
     "url": null,
     "hidden": false,
-    "updatedAt": "2026-12-07T13:02:42.656Z"
+    "updatedAt": "2026-12-07T13:04:05.345Z"
   }
 }
