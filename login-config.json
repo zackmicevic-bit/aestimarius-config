@@ -1,12 +1,12 @@
 {
   "v": 1,
   "announcement": {
-    "body": "TEST — bulletin-board wiring check. Please ignore; verifying dev-to-login broadcast.",
-    "updatedAt": "2026-12-07T13:00:38.255Z"
+    "body": "TEST2 — delete-propagation check. Ignore.",
+    "updatedAt": "2026-12-07T13:01:36.236Z"
   },
   "logo": {
     "url": null,
     "hidden": false,
-    "updatedAt": "2026-12-07T13:00:38.255Z"
+    "updatedAt": "2026-12-07T13:01:36.236Z"
   }
 }
