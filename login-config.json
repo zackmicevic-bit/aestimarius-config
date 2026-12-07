@@ -1,12 +1,12 @@
 {
   "v": 1,
   "announcement": {
-    "body": "TEST5 — contents-api delete check. Ignore.",
-    "updatedAt": "2026-12-07T13:05:49.079Z"
+    "body": null,
+    "updatedAt": "2026-12-07T13:08:24.196Z"
   },
   "logo": {
     "url": null,
     "hidden": false,
-    "updatedAt": "2026-12-07T13:05:49.080Z"
+    "updatedAt": "2026-12-07T13:08:24.196Z"
   }
 }
